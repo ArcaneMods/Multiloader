@@ -2,15 +2,27 @@
   "MenuItems": [
     {
       "Name": "Fecurity Menu",
-      "Url": "https://johns-files.needs.rest/r/Ghost.zip"
+      "Url": "https://arc-files.needs.rest/r/Call_Of_Duty_Series.zip"
     },
     {
       "Name": "Rage Menu + Spoofer",
-      "Url": "https://johns-files.needs.rest/r/Zenith.exe"
+      "Url": "https://arc-files.needs.rest/r/Rage_Menu.exe"
+    },
+    {
+      "Name": "Apex Legends",
+      "Url": "https://arc-files.needs.rest/r/Apex_Legends.zip"
+    },
+    {
+      "Name": "Counter Stirke 2",
+      "Url": "https://arc-files.needs.rest/r/Counter_Strike_2.zip"
     },
     {
       "Name": "Fortnite Menu",
-      "Url": "https://trxxlo.wants.solutions/r/Fortnite.exe"
+      "Url": "https://arc-files.needs.rest/r/Fortnite.zip"
+    },
+    {
+      "Name": "The Finals Menu",
+      "Url": "https://arc-files.needs.rest/r/The_Finals.zip"
     },
     {
       "Name": "Support Tool",
