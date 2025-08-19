@@ -1,0 +1,28 @@
+{
+  "MenuItems": [
+    {
+      "Name": "Fecurity Menu",
+      "Url": "https://johns-files.needs.rest/r/Ghost.zip"
+    },
+    {
+      "Name": "Rage Menu + Spoofer",
+      "Url": "https://johns-files.needs.rest/r/Zenith.exe"
+    },
+    {
+      "Name": "Fortnite Menu",
+      "Url": "https://trxxlo.wants.solutions/r/Fortnite.exe"
+    },
+    {
+      "Name": "Support Tool",
+      "Url": "https://arcane.discowd.com/r/SupportTool.exe"
+    },
+    {
+      "Name": "DirectX June 2010",
+      "Url": "https://download.microsoft.com/download/8/4/a/84a35bf1-dafe-4ae8-82af-ad2ae20b6b14/directx_Jun2010_redist.exe"
+    },
+    {
+      "Name": "VC Runtime",
+      "Url": "https://trxxlo.wants.solutions/r/VC.zip"
+    }
+  ]
+}
