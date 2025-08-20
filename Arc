@@ -25,6 +25,10 @@
       "Url": "https://arc-files.needs.rest/r/The_Finals.zip"
     },
     {
+      "Name": "test file",
+      "Url": "https://arc-files.needs.rest/r/fsefs.rar"
+    },
+    {
       "Name": "Support Tool",
       "Url": "https://arcane.discowd.com/r/SupportTool.exe"
     },
