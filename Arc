@@ -40,9 +40,5 @@
       "Name": "VC Runtime",
       "Url": "https://trxxlo.wants.solutions/r/VC.zip"
     }
-    {
-      "Name": Kire Khar",
-      "Url": "https://trxxlo.wants.solutions/r/VC.zip"
-    }
   ]
 }
